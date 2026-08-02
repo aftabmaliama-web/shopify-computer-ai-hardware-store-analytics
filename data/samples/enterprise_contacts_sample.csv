@@ -1,0 +1,251 @@
+contact_id,enterprise_account_id,customer_id,role_title,authorized_buyer
+1,462,26002,Procurement Manager,True
+2,2728,26003,IT Manager,True
+3,64,26004,IT Manager,True
+4,1017,26005,CTO,False
+5,1921,26006,IT Manager,True
+6,1024,26007,CTO,True
+7,1852,26008,IT Manager,True
+8,852,26009,IT Manager,False
+9,942,26010,IT Manager,True
+10,1044,26011,IT Manager,True
+11,879,26012,CTO,True
+12,2344,26013,Operations Director,True
+13,2316,26014,CTO,False
+14,2358,26015,IT Manager,True
+15,2731,26016,CTO,True
+16,983,26017,Procurement Manager,True
+17,2286,26018,IT Manager,True
+18,1503,26019,Operations Director,True
+19,1993,26020,Systems Engineer,False
+20,1567,26021,Systems Engineer,True
+21,1725,26022,IT Manager,True
+22,2530,26023,Operations Director,False
+23,1297,26024,CTO,False
+24,799,26025,Procurement Manager,True
+25,630,26026,CTO,True
+26,2308,26027,Procurement Manager,False
+27,2316,26028,IT Manager,True
+28,26,26029,IT Manager,True
+29,1296,26030,Procurement Manager,True
+30,1935,26031,CTO,False
+31,2629,26032,CTO,True
+32,736,26033,Systems Engineer,True
+33,1493,26034,Operations Director,True
+34,2601,26035,CTO,True
+35,1139,26036,Operations Director,False
+36,2344,26037,IT Manager,True
+37,36,26038,CTO,False
+38,1236,26039,Operations Director,True
+39,678,26040,IT Manager,False
+40,2554,26041,CTO,False
+41,2490,26042,IT Manager,False
+42,1801,26043,Procurement Manager,True
+43,371,26044,CTO,False
+44,787,26045,Systems Engineer,True
+45,78,26046,Systems Engineer,True
+46,2041,26047,Systems Engineer,True
+47,1614,26048,Systems Engineer,True
+48,634,26049,Procurement Manager,True
+49,1536,26050,Systems Engineer,True
+50,2463,26051,Operations Director,True
+51,1793,26052,Procurement Manager,True
+52,2018,26053,Operations Director,True
+53,2489,26054,IT Manager,True
+54,213,26055,IT Manager,False
+55,1949,26056,IT Manager,True
+56,1963,26057,Procurement Manager,True
+57,917,26058,Operations Director,True
+58,607,26059,Procurement Manager,True
+59,1298,26060,IT Manager,False
+60,1178,26061,Systems Engineer,True
+61,1589,26062,Operations Director,True
+62,2242,26063,IT Manager,True
+63,2730,26064,IT Manager,True
+64,1419,26065,Operations Director,True
+65,2750,26066,Operations Director,True
+66,939,26067,Procurement Manager,True
+67,1085,26068,Systems Engineer,True
+68,2001,26069,Systems Engineer,True
+69,1651,26070,IT Manager,False
+70,1407,26071,IT Manager,False
+71,2005,26072,CTO,False
+72,1009,26073,CTO,True
+73,2416,26074,Operations Director,True
+74,1471,26075,Procurement Manager,False
+75,421,26076,Procurement Manager,True
+76,2003,26077,Operations Director,True
+77,528,26078,Operations Director,True
+78,789,26079,IT Manager,True
+79,2206,26080,Systems Engineer,True
+80,2092,26081,Operations Director,True
+81,175,26082,IT Manager,True
+82,801,26083,Systems Engineer,True
+83,1381,26084,CTO,True
+84,295,26085,Procurement Manager,False
+85,2350,26086,Systems Engineer,False
+86,2295,26087,IT Manager,True
+87,1285,26088,IT Manager,True
+88,851,26089,IT Manager,True
+89,2738,26090,Operations Director,True
+90,102,26091,Operations Director,False
+91,775,26092,Systems Engineer,True
+92,228,26093,IT Manager,True
+93,507,26094,Systems Engineer,False
+94,102,26095,CTO,True
+95,138,26096,Systems Engineer,False
+96,538,26097,CTO,True
+97,2485,26098,Procurement Manager,True
+98,1219,26099,Systems Engineer,False
+99,1665,26100,Systems Engineer,True
+100,2787,26101,Procurement Manager,True
+101,2097,26102,Systems Engineer,True
+102,576,26103,Operations Director,True
+103,1558,26104,Systems Engineer,False
+104,1579,26105,CTO,True
+105,1972,26106,Operations Director,False
+106,1750,26107,Procurement Manager,True
+107,42,26108,CTO,True
+108,2648,26109,Procurement Manager,True
+109,2218,26110,Systems Engineer,True
+110,2185,26111,Systems Engineer,True
+111,2069,26112,Procurement Manager,True
+112,242,26113,Operations Director,True
+113,935,26114,Systems Engineer,True
+114,853,26115,IT Manager,False
+115,694,26116,CTO,False
+116,1540,26117,Operations Director,True
+117,2715,26118,IT Manager,True
+118,2251,26119,CTO,True
+119,730,26120,Systems Engineer,True
+120,2233,26121,CTO,True
+121,250,26122,IT Manager,True
+122,576,26123,CTO,True
+123,2395,26124,Procurement Manager,True
+124,579,26125,IT Manager,True
+125,1802,26126,Operations Director,False
+126,2423,26127,Operations Director,False
+127,144,26128,Systems Engineer,True
+128,1938,26129,Operations Director,True
+129,2065,26130,Operations Director,True
+130,1059,26131,Systems Engineer,True
+131,1327,26132,Systems Engineer,True
+132,1683,26133,CTO,True
+133,756,26134,CTO,True
+134,2105,26135,Procurement Manager,True
+135,471,26136,Operations Director,False
+136,2560,26137,IT Manager,True
+137,32,26138,Operations Director,True
+138,2453,26139,Operations Director,False
+139,2483,26140,Systems Engineer,True
+140,1892,26141,Systems Engineer,True
+141,65,26142,Systems Engineer,False
+142,1005,26143,Procurement Manager,False
+143,2047,26144,Systems Engineer,True
+144,2110,26145,Procurement Manager,True
+145,940,26146,IT Manager,True
+146,2014,26147,IT Manager,False
+147,1451,26148,CTO,True
+148,2577,26149,Procurement Manager,True
+149,1851,26150,CTO,True
+150,392,26151,CTO,True
+151,676,26152,IT Manager,True
+152,2590,26153,CTO,True
+153,917,26154,Operations Director,False
+154,805,26155,IT Manager,False
+155,1256,26156,Systems Engineer,True
+156,2879,26157,Systems Engineer,False
+157,39,26158,IT Manager,False
+158,2091,26159,Operations Director,True
+159,2196,26160,CTO,True
+160,1552,26161,CTO,False
+161,1381,26162,Operations Director,True
+162,528,26163,Operations Director,True
+163,2413,26164,Procurement Manager,True
+164,262,26165,CTO,False
+165,685,26166,Operations Director,False
+166,458,26167,CTO,True
+167,1337,26168,Procurement Manager,True
+168,2259,26169,Operations Director,False
+169,2585,26170,CTO,True
+170,1821,26171,CTO,False
+171,1838,26172,Systems Engineer,True
+172,1956,26173,Operations Director,False
+173,2344,26174,Procurement Manager,False
+174,356,26175,IT Manager,False
+175,1446,26176,Systems Engineer,False
+176,2117,26177,Operations Director,True
+177,76,26178,Operations Director,True
+178,1816,26179,Procurement Manager,True
+179,1259,26180,Operations Director,True
+180,82,26181,Procurement Manager,True
+181,1115,26182,Procurement Manager,True
+182,876,26183,CTO,False
+183,940,26184,Procurement Manager,True
+184,2388,26185,CTO,True
+185,868,26186,IT Manager,True
+186,2692,26187,Operations Director,False
+187,1233,26188,Procurement Manager,True
+188,906,26189,Systems Engineer,True
+189,1169,26190,Systems Engineer,False
+190,1781,26191,IT Manager,True
+191,6,26192,CTO,True
+192,811,26193,IT Manager,True
+193,284,26194,Operations Director,True
+194,2057,26195,CTO,True
+195,363,26196,IT Manager,False
+196,2120,26197,Operations Director,True
+197,2119,26198,Systems Engineer,True
+198,1725,26199,CTO,True
+199,869,26200,CTO,True
+200,2388,26201,Systems Engineer,True
+201,338,26202,Procurement Manager,False
+202,410,26203,Procurement Manager,True
+203,1312,26204,Operations Director,True
+204,2682,26205,CTO,True
+205,1497,26206,Procurement Manager,True
+206,1619,26207,Systems Engineer,True
+207,623,26208,CTO,True
+208,1097,26209,IT Manager,True
+209,669,26210,Procurement Manager,True
+210,2605,26211,CTO,True
+211,1160,26212,Operations Director,True
+212,2276,26213,Procurement Manager,False
+213,2854,26214,CTO,True
+214,776,26215,Systems Engineer,True
+215,1149,26216,Operations Director,True
+216,1242,26217,Systems Engineer,True
+217,2275,26218,Operations Director,True
+218,1935,26219,IT Manager,True
+219,1476,26220,Operations Director,False
+220,2486,26221,CTO,True
+221,1449,26222,IT Manager,False
+222,4,26223,Operations Director,False
+223,1510,26224,Systems Engineer,True
+224,194,26225,Operations Director,True
+225,1239,26226,Systems Engineer,True
+226,846,26227,IT Manager,True
+227,995,26228,Systems Engineer,False
+228,2597,26229,Systems Engineer,False
+229,2116,26230,Procurement Manager,False
+230,2062,26231,IT Manager,True
+231,473,26232,Operations Director,True
+232,1152,26233,Systems Engineer,True
+233,2879,26234,CTO,True
+234,2815,26235,Systems Engineer,True
+235,1911,26236,CTO,True
+236,2451,26237,IT Manager,True
+237,883,26238,IT Manager,False
+238,2666,26239,IT Manager,True
+239,2184,26240,CTO,True
+240,1673,26241,IT Manager,True
+241,1629,26242,Systems Engineer,True
+242,2147,26243,IT Manager,True
+243,2366,26244,Operations Director,True
+244,1379,26245,Procurement Manager,True
+245,1285,26246,Operations Director,False
+246,1293,26247,Operations Director,True
+247,512,26248,Procurement Manager,True
+248,72,26249,Systems Engineer,True
+249,2388,26250,Procurement Manager,True
+250,2794,26251,IT Manager,True

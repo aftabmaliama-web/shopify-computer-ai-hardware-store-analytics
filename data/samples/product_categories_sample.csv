@@ -1,0 +1,19 @@
+category_id,category_name,category_group,margin_band
+1,CPUs,components,medium
+2,GPUs,components,low
+3,Motherboards,components,medium
+4,RAM,components,medium
+5,SSDs & Storage,components,medium
+6,Power Supplies,components,high
+7,Cooling,components,high
+8,Cases,components,high
+9,Laptops,systems,medium
+10,Prebuilt Desktops,systems,medium
+11,Gaming Systems,systems,medium
+12,Advanced Workstations,systems,low
+13,Servers,systems,medium
+14,Networking,infrastructure,high
+15,Monitors,peripherals,medium
+16,Keyboards & Mice,accessories,high
+17,Cables & Adapters,accessories,high
+18,Services & Support,services,high

@@ -1,0 +1,27 @@
+# Entity relationship diagram
+
+```mermaid
+erDiagram
+  CUSTOMERS ||--o| CONSUMER_PROFILES : has
+  CUSTOMERS }o--|| ENTERPRISE_ACCOUNTS : belongs_to
+  CUSTOMERS ||--o{ CUSTOMER_ADDRESSES : uses
+  CUSTOMERS ||--o{ WEBSITE_SESSIONS : visits
+  ACQUISITION_CHANNELS ||--o{ WEBSITE_SESSIONS : sources
+  WEBSITE_SESSIONS ||--o{ FUNNEL_EVENTS : contains
+  CUSTOMERS ||--o{ ORDERS : places
+  WEBSITE_SESSIONS o|--o| ORDERS : converts
+  ORDERS ||--|{ ORDER_ITEMS : contains
+  PRODUCTS ||--o{ ORDER_ITEMS : sold_as
+  PRODUCT_CATEGORIES ||--o{ PRODUCTS : classifies
+  PRODUCTS ||--o{ INVENTORY : stocked
+  WAREHOUSES ||--o{ INVENTORY : holds
+  ORDERS ||--o{ FULFILLMENT_RECORDS : fulfilled_by
+  FULFILLMENT_RECORDS ||--o{ SHIPMENTS : ships
+  CUSTOMERS ||--o{ CONSUMER_MEMBERSHIPS : enrolls
+  CONSUMER_MEMBERSHIPS ||--o{ MEMBERSHIP_BILLING_EVENTS : bills
+  ENTERPRISE_ACCOUNTS ||--o{ ENTERPRISE_CONTRACTS : signs
+  ENTERPRISE_ACCOUNTS ||--o{ ENTERPRISE_OPPORTUNITIES : pursues
+  ENTERPRISE_OPPORTUNITIES ||--o{ QUOTES : receives
+  QUOTES ||--|{ QUOTE_ITEMS : contains
+  PRODUCTS ||--o{ QUOTE_ITEMS : quoted_as
+```

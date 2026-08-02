@@ -1,0 +1,7 @@
+configuration_id,configuration_name,segment,base_product_id
+1,Creator Pro,consumer,10
+2,Gaming Elite,consumer,11
+3,Compute Studio,consumer,40
+4,SMB Standard Workstation,smb,174
+5,Enterprise GPU Compute Node,large_enterprise,26
+6,Enterprise Memory Server,large_enterprise,4

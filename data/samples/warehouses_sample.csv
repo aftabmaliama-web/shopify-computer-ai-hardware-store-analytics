@@ -1,0 +1,4 @@
+warehouse_id,warehouse_name,region,daily_order_capacity,daily_assembly_capacity
+1,East Hub,East,260,28
+2,Central Hub,Central,230,24
+3,West Hub,West,190,20

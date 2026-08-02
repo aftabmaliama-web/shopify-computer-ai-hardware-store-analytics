@@ -1,0 +1,8 @@
+channel_id,channel_name,channel_group
+1,Direct,direct
+2,Organic Search,earned
+3,Paid Search,paid
+4,Affiliate,paid
+5,Paid Social,paid
+6,Email,owned
+7,Referral,earned

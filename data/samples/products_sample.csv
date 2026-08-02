@@ -1,0 +1,181 @@
+product_id,sku,product_name,category_id,list_price,unit_cost,is_configurable,is_constrained,active,socket_type,memory_type,wattage,form_factor
+1,HW-15-0001,Monitor Series 001,15,329.31,217.33,False,False,True,,,,
+2,HW-05-0002,SSDs & Storage Series 002,5,116.33,70.45,False,False,True,,,,
+3,HW-11-0003,Gaming System Series 003,11,1200.22,878.31,True,False,True,,,650,mATX
+4,HW-13-0004,Server Series 004,13,17975.56,14115.56,True,True,True,,DDR5,,
+5,HW-02-0005,GPU Series 005,2,203.02,174.17,False,False,True,,,1000,
+6,HW-08-0006,Case Series 006,8,105.17,58.18,False,False,True,,,,E-ATX
+7,HW-07-0007,Cooling Series 007,7,54.38,29.85,False,False,True,,,,
+8,HW-02-0008,GPU Series 008,2,750.82,649.07,False,True,True,,,850,
+9,HW-05-0009,SSDs & Storage Series 009,5,326.4,204.28,False,False,True,,,,
+10,HW-10-0010,Prebuilt Desktop Series 010,10,1678.2,1240.53,True,False,True,,,550,ATX
+11,HW-11-0011,Gaming System Series 011,11,2425.93,1793.36,True,False,True,,,750,mATX
+12,HW-11-0012,Gaming System Series 012,11,4266.15,2980.66,True,False,True,,,1200,mATX
+13,HW-14-0013,Networking Series 013,14,1237.72,721.87,False,False,True,,,,
+14,HW-09-0014,Laptop Series 014,9,2873.39,2069.64,False,False,True,,,,
+15,HW-02-0015,GPU Series 015,2,1418.26,1184.68,False,False,True,,,550,
+16,HW-09-0016,Laptop Series 016,9,1407.07,1020.5,False,False,True,,,,
+17,HW-13-0017,Server Series 017,13,3549.41,2616.02,True,True,True,,DDR4,,
+18,HW-04-0018,RAM Series 018,4,173.05,111.88,False,False,True,,DDR4,,
+19,HW-02-0019,GPU Series 019,2,766.21,631.68,False,False,True,,,1200,
+20,HW-05-0020,SSDs & Storage Series 020,5,248.28,155.86,False,False,True,,,,
+21,HW-07-0021,Cooling Series 021,7,58.5,33.12,False,False,True,LGA1700,,,
+22,HW-05-0022,SSDs & Storage Series 022,5,175.72,111.19,False,False,True,,,,
+23,HW-05-0023,SSDs & Storage Series 023,5,152.68,99.51,False,False,True,,,,
+24,HW-04-0024,RAM Series 024,4,207.04,136.95,False,False,True,,ECC DDR5,,
+25,HW-10-0025,Prebuilt Desktop Series 025,10,3261.59,2375.77,True,False,False,,,650,mATX
+26,HW-10-0026,Prebuilt Desktop Series 026,10,1608.99,1131.62,True,False,True,,,650,ATX
+27,HW-05-0027,SSDs & Storage Series 027,5,393.91,249.76,False,False,True,,,,
+28,HW-10-0028,Prebuilt Desktop Series 028,10,2751.6,2019.46,True,False,True,,,850,E-ATX
+29,HW-13-0029,Server Series 029,13,16929.97,12701.4,True,True,True,,ECC DDR5,,
+30,HW-05-0030,SSDs & Storage Series 030,5,125.15,76.18,False,False,True,,,,
+31,HW-09-0031,Laptop Series 031,9,2600.04,2009.07,False,False,True,,,,
+32,HW-07-0032,Cooling Series 032,7,66.66,34.99,False,False,True,LGA1700,,,
+33,HW-04-0033,RAM Series 033,4,137.78,80.61,False,True,True,,DDR4,,
+34,HW-10-0034,Prebuilt Desktop Series 034,10,1812.59,1400.09,True,False,True,,,1000,E-ATX
+35,HW-05-0035,SSDs & Storage Series 035,5,128.51,83.72,False,False,True,,,,
+36,HW-05-0036,SSDs & Storage Series 036,5,141.32,89.19,False,False,True,,,,
+37,HW-02-0037,GPU Series 037,2,545.98,447.16,False,False,True,,,1200,
+38,HW-14-0038,Networking Series 038,14,144.37,80.27,False,False,True,,,,
+39,HW-08-0039,Case Series 039,8,80.76,47.07,False,False,True,,,,ATX
+40,HW-12-0040,Advanced Workstation Series 040,12,13552.27,10883.01,True,True,True,,DDR4,650,E-ATX
+41,HW-01-0041,CPU Series 041,1,71.2,47.23,False,False,True,,,,
+42,HW-16-0042,Keyboards & Mice Series 042,16,152.27,72.96,False,False,True,,,,
+43,HW-06-0043,Power Supplie Series 043,6,121.42,69.12,False,False,True,,,550,
+44,HW-03-0044,Motherboard Series 044,3,379.73,264.8,False,False,True,sTR5,DDR4,,ATX
+45,HW-10-0045,Prebuilt Desktop Series 045,10,1089.95,767.0,True,False,True,,,850,ATX
+46,HW-17-0046,Cables & Adapter Series 046,17,15.12,6.17,False,False,True,,,,
+47,HW-14-0047,Networking Series 047,14,126.32,81.0,False,False,True,,,,
+48,HW-14-0048,Networking Series 048,14,920.0,561.84,False,False,True,,,,
+49,HW-01-0049,CPU Series 049,1,199.71,144.25,False,False,True,sTR5,,,
+50,HW-01-0050,CPU Series 050,1,338.46,247.83,False,False,True,,,,
+51,HW-04-0051,RAM Series 051,4,162.25,93.84,False,True,True,,DDR4,,
+52,HW-10-0052,Prebuilt Desktop Series 052,10,3045.01,2233.23,True,False,True,,,650,E-ATX
+53,HW-07-0053,Cooling Series 053,7,37.18,18.79,False,False,True,,,,
+54,HW-10-0054,Prebuilt Desktop Series 054,10,1044.59,755.46,True,False,True,,,850,mATX
+55,HW-13-0055,Server Series 055,13,13534.96,10718.59,True,True,True,,ECC DDR5,,
+56,HW-05-0056,SSDs & Storage Series 056,5,154.78,94.61,False,False,True,,,,
+57,HW-12-0057,Advanced Workstation Series 057,12,4141.6,3265.28,True,True,True,,DDR4,1200,E-ATX
+58,HW-12-0058,Advanced Workstation Series 058,12,9070.24,7021.69,True,True,True,,DDR4,650,ATX
+59,HW-08-0059,Case Series 059,8,142.14,84.17,False,False,True,,,,ATX
+60,HW-09-0060,Laptop Series 060,9,1179.56,866.2,False,False,True,,,,
+61,HW-03-0061,Motherboard Series 061,3,317.69,213.15,False,False,True,,DDR5,,ATX
+62,HW-11-0062,Gaming System Series 062,11,3922.22,2943.31,True,False,True,,,1200,E-ATX
+63,HW-07-0063,Cooling Series 063,7,104.11,56.73,False,False,False,LGA1700,,,
+64,HW-02-0064,GPU Series 064,2,423.82,350.74,False,True,True,,,750,
+65,HW-10-0065,Prebuilt Desktop Series 065,10,1375.55,973.62,True,False,True,,,1000,mATX
+66,HW-14-0066,Networking Series 066,14,186.84,117.28,False,False,True,,,,
+67,HW-01-0067,CPU Series 067,1,135.0,91.77,False,False,True,sTR5,,,
+68,HW-06-0068,Power Supplie Series 068,6,282.28,161.8,False,False,True,,,850,
+69,HW-09-0069,Laptop Series 069,9,1611.88,1215.85,False,False,True,,,,
+70,HW-01-0070,CPU Series 070,1,179.42,123.88,False,False,True,sTR5,,,
+71,HW-09-0071,Laptop Series 071,9,1018.82,757.15,False,False,True,,,,
+72,HW-12-0072,Advanced Workstation Series 072,12,7476.34,6154.8,True,True,True,,DDR4,650,E-ATX
+73,HW-12-0073,Advanced Workstation Series 073,12,3576.15,2681.25,True,True,True,,ECC DDR5,1200,mATX
+74,HW-05-0074,SSDs & Storage Series 074,5,115.54,73.05,False,False,True,,,,
+75,HW-12-0075,Advanced Workstation Series 075,12,4768.81,3938.07,True,True,True,,ECC DDR5,550,E-ATX
+76,HW-01-0076,CPU Series 076,1,63.94,45.24,False,False,True,,,,
+77,HW-10-0077,Prebuilt Desktop Series 077,10,1238.67,920.32,True,False,True,,,550,mATX
+78,HW-16-0078,Keyboards & Mice Series 078,16,33.49,16.05,False,False,True,,,,
+79,HW-02-0079,GPU Series 079,2,247.97,207.28,False,True,True,,,650,
+80,HW-13-0080,Server Series 080,,11024.21,8260.59,True,True,True,,ECC DDR5,,
+81,HW-02-0081,GPU Series 081,2,453.19,399.3,False,False,True,,,650,
+82,HW-01-0082,CPU Series 082,1,90.87,62.85,False,False,True,AM5,,,
+83,HW-06-0083,Power Supplie Series 083,6,207.02,127.66,False,False,True,,,550,
+84,HW-02-0084,GPU Series 084,2,216.7,170.97,False,False,True,,,1000,
+85,HW-09-0085,Laptop Series 085,9,2143.52,1619.01,False,False,True,,,,
+86,HW-14-0086,Networking Series 086,14,1058.38,647.5,False,False,True,,,,
+87,HW-08-0087,Case Series 087,8,184.65,111.99,False,False,True,,,,ATX
+88,HW-02-0088,GPU Series 088,2,932.25,807.02,False,True,True,,,750,
+89,HW-03-0089,Motherboard Series 089,3,224.55,152.93,False,False,True,LGA1700,ECC DDR5,,mATX
+90,HW-02-0090,GPU Series 090,2,1326.06,1079.68,False,True,True,,,550,
+91,HW-02-0091,GPU Series 091,2,362.0,294.75,False,True,True,,,850,
+92,HW-18-0092,Services & Support Series 092,18,140.14,43.06,False,False,True,,,,
+93,HW-07-0093,Cooling Series 093,7,117.77,65.33,False,False,True,sTR5,,,
+94,HW-16-0094,Keyboards & Mice Series 094,16,30.65,14.92,False,False,True,,,,
+95,HW-07-0095,Cooling Series 095,7,94.31,50.2,False,False,True,LGA1700,,,
+96,HW-09-0096,Laptop Series 096,9,1009.45,793.31,False,False,True,,,,
+97,HW-04-0097,RAM Series 097,4,58.96,34.05,False,True,True,,DDR5,,
+98,HW-14-0098,Networking Series 098,14,243.67,149.44,False,False,True,,,,
+99,HW-05-0099,SSDs & Storage Series 099,5,148.39,92.08,False,False,True,,,,
+100,HW-05-0100,SSDs & Storage Series 100,5,74.45,49.63,False,False,True,,,,
+101,HW-13-0101,Server Series 101,13,5972.04,4545.82,True,False,True,,DDR5,,
+102,HW-01-0102,CPU Series 102,1,445.88,307.07,False,False,True,LGA1700,,,
+103,HW-15-0103,Monitor Series 103,15,222.77,146.26,False,False,True,,,,
+104,HW-08-0104,Case Series 104,8,168.92,100.89,False,False,True,,,,ATX
+105,HW-14-0105,Networking Series 105,14,284.4,171.38,False,False,True,,,,
+106,HW-12-0106,Advanced Workstation Series 106,12,6461.66,4504.31,True,True,True,,DDR5,1200,E-ATX
+107,HW-11-0107,Gaming System Series 107,11,2871.07,2112.23,True,False,True,,,1000,ATX
+108,HW-09-0108,Laptop Series 108,9,738.62,532.96,False,False,True,,,,
+109,HW-06-0109,Power Supplie Series 109,6,140.89,83.02,False,False,True,,,750,
+110,HW-03-0110,Motherboard Series 110,3,160.84,108.3,False,False,True,sTR5,ECC DDR5,,E-ATX
+111,HW-17-0111,Cables & Adapter Series 111,17,12.97,5.45,False,False,True,,,,
+112,HW-02-0112,GPU Series 112,2,290.58,249.53,False,True,True,,,750,
+113,HW-10-0113,Prebuilt Desktop Series 113,10,1821.63,1323.28,True,False,True,,,550,E-ATX
+114,HW-06-0114,Power Supplie Series 114,6,301.64,178.16,False,False,True,,,650,
+115,HW-14-0115,Networking Series 115,14,151.99,91.79,False,False,True,,,,
+116,HW-10-0116,Prebuilt Desktop Series 116,10,1602.47,1131.89,True,False,True,,,1000,ATX
+117,HW-13-0117,Server Series 117,13,8677.93,6084.82,True,True,True,,DDR4,,
+118,HW-08-0118,Case Series 118,8,215.5,121.33,False,False,False,,,,ATX
+119,HW-15-0119,Monitor Series 119,15,367.75,248.08,False,False,True,,,,
+120,HW-07-0120,Cooling Series 120,7,57.38,31.94,False,False,True,AM5,,,
+121,HW-08-0121,Case Series 121,8,144.21,87.05,False,False,True,,,,ATX
+122,HW-10-0122,Prebuilt Desktop Series 122,10,936.12,723.24,True,False,True,,,1200,E-ATX
+123,HW-03-0123,Motherboard Series 123,3,202.54,122.69,False,False,True,AM5,DDR5,,E-ATX
+124,HW-12-0124,Advanced Workstation Series 124,12,5815.13,4628.02,True,False,True,,DDR4,650,mATX
+125,HW-12-0125,Advanced Workstation Series 125,12,3587.2,2773.59,True,False,True,,DDR5,750,ATX
+126,HW-02-0126,GPU Series 126,2,1002.69,814.43,False,True,True,,,550,
+127,HW-09-0127,Laptop Series 127,9,1165.66,837.96,False,False,True,,,,
+128,HW-12-0128,Advanced Workstation Series 128,,3351.32,2689.58,True,True,True,,ECC DDR5,650,ATX
+129,HW-02-0129,GPU Series 129,2,1108.12,902.49,False,True,True,,,1200,
+130,HW-11-0130,Gaming System Series 130,11,3015.87,2386.3,True,False,True,,,650,mATX
+131,HW-01-0131,CPU Series 131,1,215.02,150.59,False,False,True,AM5,,,
+132,HW-13-0132,Server Series 132,13,3877.08,2917.56,True,True,True,,DDR5,,
+133,HW-09-0133,Laptop Series 133,9,722.43,517.85,False,False,True,,,,
+134,HW-04-0134,RAM Series 134,4,172.43,100.65,False,False,True,,DDR4,,
+135,HW-05-0135,SSDs & Storage Series 135,5,467.48,300.3,False,False,True,,,,
+136,HW-02-0136,GPU Series 136,2,436.57,340.52,False,True,True,,,750,
+137,HW-08-0137,Case Series 137,8,85.23,49.34,False,False,True,,,,E-ATX
+138,HW-11-0138,Gaming System Series 138,11,2650.69,1889.09,True,False,True,,,750,E-ATX
+139,HW-09-0139,Laptop Series 139,9,1906.98,1391.88,False,False,True,,,,
+140,HW-07-0140,Cooling Series 140,,50.09,25.47,False,False,True,AM5,,,
+141,HW-11-0141,Gaming System Series 141,11,1460.45,1056.16,True,False,True,,,550,mATX
+142,HW-02-0142,GPU Series 142,2,506.39,420.66,False,False,True,,,1000,
+143,HW-04-0143,RAM Series 143,4,259.29,149.8,False,False,True,,DDR4,,
+144,HW-08-0144,Case Series 144,8,94.45,54.64,False,False,True,,,,E-ATX
+145,HW-01-0145,CPU Series 145,1,92.56,62.77,False,False,True,,,,
+146,HW-06-0146,Power Supplie Series 146,6,132.19,77.21,False,False,True,,,750,
+147,HW-06-0147,Power Supplie Series 147,6,186.5,105.09,False,False,True,,,750,
+148,HW-07-0148,Cooling Series 148,7,26.88,14.87,False,False,True,LGA1700,,,
+149,HW-18-0149,Services & Support Series 149,18,1261.7,315.43,False,False,True,,,,
+150,HW-16-0150,Keyboards & Mice Series 150,16,65.66,33.09,False,False,True,,,,
+151,HW-09-0151,Laptop Series 151,9,1585.71,1070.27,False,False,True,,,,
+152,HW-09-0152,Laptop Series 152,9,1424.06,1096.13,False,False,True,,,,
+153,HW-04-0153,RAM Series 153,4,281.91,163.05,False,False,True,,DDR5,,
+154,HW-17-0154,Cables & Adapter Series 154,17,10.58,4.01,False,False,True,,,,
+155,HW-14-0155,Networking Series 155,14,168.69,104.27,False,False,True,,,,
+156,HW-10-0156,Prebuilt Desktop Series 156,10,1521.74,1108.03,True,False,True,,,1000,E-ATX
+157,HW-11-0157,Gaming System Series 157,11,3370.73,2608.81,True,False,True,,,850,E-ATX
+158,HW-11-0158,Gaming System Series 158,11,4319.93,3251.98,True,False,True,,,1200,E-ATX
+159,HW-09-0159,Laptop Series 159,9,755.28,557.41,False,False,True,,,,
+160,HW-13-0160,Server Series 160,13,7108.94,5484.55,True,False,True,,ECC DDR5,,
+161,HW-01-0161,CPU Series 161,1,282.76,204.78,False,False,True,,,,
+162,HW-13-0162,Server Series 162,13,9182.3,7176.1,True,False,True,,ECC DDR5,,
+163,HW-11-0163,Gaming System Series 163,11,2649.58,1845.88,True,False,True,,,550,ATX
+164,HW-14-0164,Networking Series 164,14,1089.79,654.31,False,False,True,,,,
+165,HW-04-0165,RAM Series 165,4,55.61,32.37,False,True,True,,ECC DDR5,,
+166,HW-02-0166,GPU Series 166,2,1158.72,941.4,False,False,True,,,650,
+167,HW-14-0167,Networking Series 167,14,880.54,556.65,False,False,True,,,,
+168,HW-13-0168,Server Series 168,13,4775.52,3583.51,True,False,True,,DDR4,,
+169,HW-12-0169,Advanced Workstation Series 169,12,4363.1,3461.92,True,True,True,,ECC DDR5,550,mATX
+170,HW-03-0170,Motherboard Series 170,3,142.17,96.52,False,False,True,LGA1700,DDR4,,ATX
+171,HW-02-0171,GPU Series 171,2,1311.55,1055.5,False,False,True,,,1200,
+172,HW-14-0172,Networking Series 172,14,346.46,200.12,False,False,True,,,,
+173,HW-10-0173,Prebuilt Desktop Series 173,10,2809.01,2087.35,True,False,True,,,1000,ATX
+174,HW-11-0174,Gaming System Series 174,11,1359.08,988.11,True,False,True,,,1200,E-ATX
+175,HW-08-0175,Case Series 175,8,74.5,39.99,False,False,True,,,,ATX
+176,HW-13-0176,Server Series 176,13,6965.06,5148.01,True,True,True,,ECC DDR5,,
+177,HW-13-0177,Server Series 177,13,7362.08,5668.65,True,False,True,,DDR4,,
+178,HW-04-0178,RAM Series 178,,115.6,72.7,False,True,True,,DDR4,,
+179,HW-12-0179,Advanced Workstation Series 179,12,12359.5,9728.33,True,False,True,,DDR4,1000,ATX
+180,HW-04-0180,RAM Series 180,4,49.94,29.49,False,True,False,,ECC DDR5,,

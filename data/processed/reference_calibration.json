@@ -1,0 +1,477 @@
+{
+  "synthetic_project_policy": "Aggregate calibration only; no raw customer, visitor, transaction, or product record is imported.",
+  "pc_parts": {
+    "source": "PC parts catalog CSV archive",
+    "total_rows": 66778,
+    "categories": {
+      "cpu-cooler": {
+        "rows": 2851,
+        "columns": [
+          "name",
+          "price",
+          "rpm",
+          "noise_level",
+          "color",
+          "size"
+        ],
+        "priced_rows": 946,
+        "price_p10": 26.445,
+        "price_median": 84.99,
+        "price_p90": 224.985
+      },
+      "external-hard-drive": {
+        "rows": 690,
+        "columns": [
+          "name",
+          "price",
+          "type",
+          "interface",
+          "capacity",
+          "price_per_gb",
+          "color"
+        ],
+        "priced_rows": 304,
+        "price_p10": 79.98,
+        "price_median": 177.15,
+        "price_p90": 622.8599999999998
+      },
+      "speakers": {
+        "rows": 302,
+        "columns": [
+          "name",
+          "price",
+          "configuration",
+          "wattage",
+          "frequency_response",
+          "color"
+        ],
+        "priced_rows": 124,
+        "price_p10": 34.99,
+        "price_median": 174.99,
+        "price_p90": 434.9900000000001
+      },
+      "case-accessory": {
+        "rows": 8,
+        "columns": [
+          "name",
+          "price",
+          "type",
+          "form_factor"
+        ],
+        "priced_rows": 0
+      },
+      "video-card": {
+        "rows": 6636,
+        "columns": [
+          "name",
+          "price",
+          "chipset",
+          "memory",
+          "core_clock",
+          "boost_clock",
+          "color",
+          "length"
+        ],
+        "priced_rows": 1275,
+        "price_p10": 198.4,
+        "price_median": 595.35,
+        "price_p90": 1629.99
+      },
+      "case": {
+        "rows": 6626,
+        "columns": [
+          "name",
+          "price",
+          "type",
+          "color",
+          "psu",
+          "side_panel",
+          "external_volume",
+          "internal_35_bays"
+        ],
+        "priced_rows": 1053,
+        "price_p10": 69.11200000000001,
+        "price_median": 124.99,
+        "price_p90": 254.988
+      },
+      "webcam": {
+        "rows": 78,
+        "columns": [
+          "name",
+          "price",
+          "resolutions",
+          "connection",
+          "focus_type",
+          "os",
+          "fov"
+        ],
+        "priced_rows": 59,
+        "price_p10": 31.12,
+        "price_median": 79.9,
+        "price_p90": 199.99
+      },
+      "fan-controller": {
+        "rows": 54,
+        "columns": [
+          "name",
+          "price",
+          "channels",
+          "channel_wattage",
+          "pwm",
+          "form_factor",
+          "color"
+        ],
+        "priced_rows": 9,
+        "price_p10": 10.47,
+        "price_median": 34.99,
+        "price_p90": 50.988
+      },
+      "motherboard": {
+        "rows": 4973,
+        "columns": [
+          "name",
+          "price",
+          "socket",
+          "form_factor",
+          "max_memory",
+          "memory_slots",
+          "color"
+        ],
+        "priced_rows": 951,
+        "price_p10": 118.83,
+        "price_median": 229.99,
+        "price_p90": 519.99
+      },
+      "mouse": {
+        "rows": 2806,
+        "columns": [
+          "name",
+          "price",
+          "tracking_method",
+          "connection_type",
+          "max_dpi",
+          "hand_orientation",
+          "color"
+        ],
+        "priced_rows": 845,
+        "price_p10": 14.99,
+        "price_median": 43.99,
+        "price_p90": 139.99
+      },
+      "headphones": {
+        "rows": 2946,
+        "columns": [
+          "name",
+          "price",
+          "type",
+          "frequency_response",
+          "microphone",
+          "wireless",
+          "enclosure_type",
+          "color"
+        ],
+        "priced_rows": 664,
+        "price_p10": 19.95,
+        "price_median": 89.99,
+        "price_p90": 328.3970000000001
+      },
+      "case-fan": {
+        "rows": 2744,
+        "columns": [
+          "name",
+          "price",
+          "size",
+          "color",
+          "rpm",
+          "airflow",
+          "noise_level",
+          "pwm"
+        ],
+        "priced_rows": 1000,
+        "price_p10": 11.47,
+        "price_median": 26.985,
+        "price_p90": 87.54
+      },
+      "keyboard": {
+        "rows": 4310,
+        "columns": [
+          "name",
+          "price",
+          "style",
+          "switches",
+          "backlit",
+          "tenkeyless",
+          "connection_type",
+          "color"
+        ],
+        "priced_rows": 824,
+        "price_p10": 27.99,
+        "price_median": 92.32499999999999,
+        "price_p90": 219.99
+      },
+      "wireless-network-card": {
+        "rows": 376,
+        "columns": [
+          "name",
+          "price",
+          "protocol",
+          "interface",
+          "color"
+        ],
+        "priced_rows": 137,
+        "price_p10": 17.98,
+        "price_median": 38.99,
+        "price_p90": 75.22200000000002
+      },
+      "sound-card": {
+        "rows": 77,
+        "columns": [
+          "name",
+          "price",
+          "channels",
+          "digital_audio",
+          "snr",
+          "sample_rate",
+          "chipset",
+          "interface"
+        ],
+        "priced_rows": 12,
+        "price_p10": 66.831,
+        "price_median": 117.24000000000001,
+        "price_p90": 405.74000000000007
+      },
+      "internal-hard-drive": {
+        "rows": 6461,
+        "columns": [
+          "name",
+          "price",
+          "capacity",
+          "price_per_gb",
+          "type",
+          "cache",
+          "form_factor",
+          "interface"
+        ],
+        "priced_rows": 2103,
+        "price_p10": 40.614000000000004,
+        "price_median": 126.97,
+        "price_p90": 376.93
+      },
+      "power-supply": {
+        "rows": 3438,
+        "columns": [
+          "name",
+          "price",
+          "type",
+          "efficiency",
+          "wattage",
+          "modular",
+          "color"
+        ],
+        "priced_rows": 567,
+        "price_p10": 74.98,
+        "price_median": 158.0,
+        "price_p90": 327.19000000000005
+      },
+      "ups": {
+        "rows": 702,
+        "columns": [
+          "name",
+          "price",
+          "capacity_w",
+          "capacity_va"
+        ],
+        "priced_rows": 302,
+        "price_p10": 119.95,
+        "price_median": 606.6700000000001,
+        "price_p90": 2792.402000000002
+      },
+      "thermal-paste": {
+        "rows": 210,
+        "columns": [
+          "name",
+          "price",
+          "amount"
+        ],
+        "priced_rows": 102,
+        "price_p10": 6.11,
+        "price_median": 12.99,
+        "price_p90": 39.92400000000001
+      },
+      "memory": {
+        "rows": 13553,
+        "columns": [
+          "name",
+          "price",
+          "speed",
+          "modules",
+          "price_per_gb",
+          "color",
+          "first_word_latency",
+          "cas_latency"
+        ],
+        "priced_rows": 2907,
+        "price_p10": 28.986,
+        "price_median": 100.27,
+        "price_p90": 301.06800000000004
+      },
+      "cpu": {
+        "rows": 1413,
+        "columns": [
+          "name",
+          "price",
+          "core_count",
+          "core_clock",
+          "boost_clock",
+          "microarchitecture",
+          "tdp",
+          "graphics"
+        ],
+        "priced_rows": 547,
+        "price_p10": 58.674,
+        "price_median": 169.89,
+        "price_p90": 496.8200000000001
+      },
+      "optical-drive": {
+        "rows": 231,
+        "columns": [
+          "name",
+          "price",
+          "bd",
+          "dvd",
+          "cd",
+          "bd_write",
+          "dvd_write",
+          "cd_write"
+        ],
+        "priced_rows": 28,
+        "price_p10": 31.98,
+        "price_median": 69.44,
+        "price_p90": 149.912
+      },
+      "monitor": {
+        "rows": 5074,
+        "columns": [
+          "name",
+          "price",
+          "screen_size",
+          "resolution",
+          "refresh_rate",
+          "response_time",
+          "panel_type",
+          "aspect_ratio"
+        ],
+        "priced_rows": 1367,
+        "price_p10": 138.99,
+        "price_median": 289.99,
+        "price_p90": 899.99
+      },
+      "wired-network-card": {
+        "rows": 157,
+        "columns": [
+          "name",
+          "price",
+          "interface",
+          "color"
+        ],
+        "priced_rows": 84,
+        "price_p10": 15.071,
+        "price_median": 42.545,
+        "price_p90": 156.45700000000002
+      },
+      "os": {
+        "rows": 62,
+        "columns": [
+          "name",
+          "price",
+          "mode",
+          "max_memory"
+        ],
+        "priced_rows": 12,
+        "price_p10": 135.39000000000001,
+        "price_median": 169.03,
+        "price_p90": 229.89100000000002
+      }
+    }
+  },
+  "clickstream": {
+    "source": "Retailrocket recommender-system clickstream",
+    "rows": 2756101,
+    "unique_visitors": 1407580,
+    "event_counts": {
+      "view": 2664312,
+      "addtocart": 69332,
+      "transaction": 22457
+    },
+    "transaction_rows": 22457,
+    "event_share": {
+      "view": 0.9666960681049062,
+      "addtocart": 0.02515582701795036,
+      "transaction": 0.008148104877143472
+    }
+  },
+  "online_retail_ii": {
+    "source": "UCI Online Retail II workbook",
+    "sheets": [
+      {
+        "sheet": "Year 2009-2010",
+        "reported_rows": 525462,
+        "columns": [
+          "Invoice",
+          "StockCode",
+          "Description",
+          "Quantity",
+          "InvoiceDate",
+          "Price",
+          "Customer ID",
+          "Country"
+        ],
+        "sample_rows_reviewed": 5000,
+        "sample_positive_quantity_rate": 0.9732,
+        "sample_median_unit_price": 2.55
+      },
+      {
+        "sheet": "Year 2010-2011",
+        "reported_rows": 541911,
+        "columns": [
+          "Invoice",
+          "StockCode",
+          "Description",
+          "Quantity",
+          "InvoiceDate",
+          "Price",
+          "Customer ID",
+          "Country"
+        ],
+        "sample_rows_reviewed": 5000,
+        "sample_positive_quantity_rate": 0.9856,
+        "sample_median_unit_price": 2.51
+      }
+    ],
+    "usage": "cohort and repeat-purchase methodology reference only"
+  },
+  "inventory_template": {
+    "source": "Shopify inventory CSV template",
+    "rows": 2,
+    "columns": [
+      "Handle",
+      "Title",
+      "Option1 Name",
+      "Option1 Value",
+      "Option2 Name",
+      "Option2 Value",
+      "Option3 Name",
+      "Option3 Value",
+      "SKU",
+      "HS Code",
+      "COO",
+      "Location",
+      "Incoming",
+      "Unavailable",
+      "Committed",
+      "Available",
+      "On hand"
+    ],
+    "usage": "field-name and inventory-pool mapping reference; sample products excluded"
+  }
+}

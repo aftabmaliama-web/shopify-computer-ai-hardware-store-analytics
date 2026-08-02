@@ -1,0 +1,251 @@
+address_id,customer_id,address_type,city,state_code,postal_code,country_code
+1,1,shipping,New York,NY,72763,US
+2,2,shipping,Phoenix,AZ,75771,US
+3,3,shipping,Phoenix,AZ,45812,US
+4,4,shipping,Chicago,IL,63673,US
+5,5,shipping,Atlanta,GA,49747,US
+6,6,shipping,Chicago,IL,78955,US
+7,7,shipping,Chicago,IL,31363,US
+8,8,shipping,Chicago,IL,58676,US
+9,9,shipping,Chicago,IL,52335,US
+10,10,shipping,Chicago,IL,13415,US
+11,11,shipping,Austin,TX,92837,US
+12,12,shipping,Austin,TX,45423,US
+13,13,shipping,Austin,TX,17373,US
+14,14,shipping,Seattle,WA,70933,US
+15,15,shipping,Seattle,WA,99436,US
+16,16,shipping,Phoenix,AZ,73705,US
+17,17,shipping,Boston,MA,45569,US
+18,18,shipping,Seattle,WA,99270,US
+19,19,shipping,Boston,MA,48223,US
+20,20,shipping,Austin,TX,94043,US
+21,21,shipping,Denver,CO,21204,US
+22,22,shipping,Atlanta,GA,82719,US
+23,23,shipping,Seattle,WA,89704,US
+24,24,shipping,Denver,CO,16117,US
+25,25,shipping,Boston,MA,83382,US
+26,26,shipping,Austin,TX,38058,US
+27,27,shipping,New York,NY,76066,US
+28,28,shipping,Seattle,WA,95035,US
+29,29,shipping,Chicago,IL,54565,US
+30,30,shipping,Austin,TX,54039,US
+31,31,shipping,Phoenix,AZ,74302,US
+32,32,shipping,New York,NY,98477,US
+33,33,shipping,Austin,TX,51480,US
+34,34,shipping,Phoenix,AZ,45161,US
+35,35,shipping,Atlanta,GA,56782,US
+36,36,shipping,Seattle,WA,34653,US
+37,37,shipping,New York,NY,20389,US
+38,38,shipping,Atlanta,GA,47140,US
+39,39,shipping,Austin,TX,22601,US
+40,40,shipping,Boston,MA,22698,US
+41,41,shipping,Phoenix,AZ,38259,US
+42,42,shipping,Boston,MA,69422,US
+43,43,shipping,Austin,TX,28209,US
+44,44,shipping,Boston,MA,31959,US
+45,45,shipping,Phoenix,AZ,18515,US
+46,46,shipping,Phoenix,AZ,76760,US
+47,47,shipping,Seattle,WA,20677,US
+48,48,shipping,Austin,TX,47693,US
+49,49,shipping,New York,NY,46416,US
+50,50,shipping,Boston,MA,70064,US
+51,51,shipping,Chicago,IL,74959,US
+52,52,shipping,Phoenix,AZ,63537,US
+53,53,shipping,Austin,TX,35039,US
+54,54,shipping,Denver,CO,71095,US
+55,55,shipping,Phoenix,AZ,67372,US
+56,56,shipping,Phoenix,AZ,10196,US
+57,57,shipping,Seattle,WA,89843,US
+58,58,shipping,Seattle,WA,10257,US
+59,59,shipping,Denver,CO,26642,US
+60,60,shipping,Austin,TX,14811,US
+61,61,shipping,Phoenix,AZ,39669,US
+62,62,shipping,Boston,MA,59840,US
+63,63,shipping,Chicago,IL,28172,US
+64,64,shipping,Chicago,IL,86536,US
+65,65,shipping,Chicago,IL,21034,US
+66,66,shipping,Chicago,IL,40801,US
+67,67,shipping,New York,NY,91378,US
+68,68,shipping,New York,NY,49337,US
+69,69,shipping,Denver,CO,46779,US
+70,70,shipping,Phoenix,AZ,28827,US
+71,71,shipping,Seattle,WA,95270,US
+72,72,shipping,Phoenix,AZ,46729,US
+73,73,shipping,Boston,MA,75574,US
+74,74,shipping,Seattle,WA,19826,US
+75,75,shipping,New York,NY,94674,US
+76,76,shipping,Austin,TX,88027,US
+77,77,shipping,Denver,CO,47027,US
+78,78,shipping,Denver,CO,43285,US
+79,79,shipping,New York,NY,61585,US
+80,80,shipping,Denver,CO,25014,US
+81,81,shipping,New York,NY,80013,US
+82,82,shipping,Denver,CO,44571,US
+83,83,shipping,Boston,MA,51335,US
+84,84,shipping,Denver,CO,86087,US
+85,85,shipping,Austin,TX,62167,US
+86,86,shipping,Denver,CO,38408,US
+87,87,shipping,Chicago,IL,77975,US
+88,88,shipping,Austin,TX,26457,US
+89,89,shipping,Seattle,WA,71275,US
+90,90,shipping,Phoenix,AZ,12345,US
+91,91,shipping,Denver,CO,14398,US
+92,92,shipping,Austin,TX,50219,US
+93,93,shipping,Austin,TX,64426,US
+94,94,shipping,Phoenix,AZ,14159,US
+95,95,shipping,Atlanta,GA,76624,US
+96,96,shipping,Boston,MA,71717,US
+97,97,shipping,Atlanta,GA,85307,US
+98,98,shipping,Seattle,WA,67500,US
+99,99,shipping,Seattle,WA,52918,US
+100,100,shipping,Seattle,WA,84789,US
+101,101,shipping,Chicago,IL,65018,US
+102,102,shipping,Chicago,IL,73864,US
+103,103,shipping,Denver,CO,58007,US
+104,104,shipping,Austin,TX,75098,US
+105,105,shipping,New York,NY,42669,US
+106,106,shipping,Atlanta,GA,36257,US
+107,107,shipping,Seattle,WA,34739,US
+108,108,shipping,Austin,TX,57478,US
+109,109,shipping,Chicago,IL,68926,US
+110,110,shipping,Seattle,WA,96965,US
+111,111,shipping,Phoenix,AZ,60934,US
+112,112,shipping,Atlanta,GA,25095,US
+113,113,shipping,New York,NY,13995,US
+114,114,shipping,New York,NY,28425,US
+115,115,shipping,New York,NY,28109,US
+116,116,shipping,Atlanta,GA,82214,US
+117,117,shipping,Boston,MA,68691,US
+118,118,shipping,Atlanta,GA,49719,US
+119,119,shipping,Seattle,WA,39461,US
+120,120,shipping,Austin,TX,50602,US
+121,121,shipping,New York,NY,73634,US
+122,122,shipping,Austin,TX,10536,US
+123,123,shipping,Boston,MA,31730,US
+124,124,shipping,Austin,TX,38540,US
+125,125,shipping,Seattle,WA,46086,US
+126,126,shipping,Boston,MA,70562,US
+127,127,shipping,Boston,MA,71122,US
+128,128,shipping,Phoenix,AZ,71094,US
+129,129,shipping,Phoenix,AZ,71833,US
+130,130,shipping,Boston,MA,33287,US
+131,131,shipping,Phoenix,AZ,46907,US
+132,132,shipping,Seattle,WA,75266,US
+133,133,shipping,Seattle,WA,82615,US
+134,134,shipping,Austin,TX,73887,US
+135,135,shipping,Chicago,IL,67348,US
+136,136,shipping,Austin,TX,84625,US
+137,137,shipping,Chicago,IL,35765,US
+138,138,shipping,Seattle,WA,44154,US
+139,139,shipping,Phoenix,AZ,35977,US
+140,140,shipping,Phoenix,AZ,11888,US
+141,141,shipping,Seattle,WA,97627,US
+142,142,shipping,Austin,TX,65176,US
+143,143,shipping,Chicago,IL,47086,US
+144,144,shipping,New York,NY,10151,US
+145,145,shipping,Boston,MA,75742,US
+146,146,shipping,Seattle,WA,22174,US
+147,147,shipping,New York,NY,50131,US
+148,148,shipping,Austin,TX,43789,US
+149,149,shipping,Austin,TX,15138,US
+150,150,shipping,Chicago,IL,96239,US
+151,151,shipping,Boston,MA,20374,US
+152,152,shipping,Phoenix,AZ,96852,US
+153,153,shipping,Denver,CO,71241,US
+154,154,shipping,New York,NY,53013,US
+155,155,shipping,Chicago,IL,30084,US
+156,156,shipping,Atlanta,GA,72958,US
+157,157,shipping,Denver,CO,29376,US
+158,158,shipping,Denver,CO,77434,US
+159,159,shipping,Boston,MA,93388,US
+160,160,shipping,New York,NY,25046,US
+161,161,shipping,Seattle,WA,13414,US
+162,162,shipping,Phoenix,AZ,62696,US
+163,163,shipping,Austin,TX,70767,US
+164,164,shipping,Boston,MA,73180,US
+165,165,shipping,New York,NY,26139,US
+166,166,shipping,New York,NY,61681,US
+167,167,shipping,Boston,MA,78820,US
+168,168,shipping,Denver,CO,62256,US
+169,169,shipping,Boston,MA,66076,US
+170,170,shipping,New York,NY,55046,US
+171,171,shipping,Atlanta,GA,62549,US
+172,172,shipping,Phoenix,AZ,94124,US
+173,173,shipping,Denver,CO,53888,US
+174,174,shipping,Phoenix,AZ,28321,US
+175,175,shipping,Phoenix,AZ,91559,US
+176,176,shipping,Denver,CO,53372,US
+177,177,shipping,New York,NY,74844,US
+178,178,shipping,Phoenix,AZ,90961,US
+179,179,shipping,New York,NY,59854,US
+180,180,shipping,Boston,MA,47094,US
+181,181,shipping,Boston,MA,15828,US
+182,182,shipping,Denver,CO,61162,US
+183,183,shipping,Austin,TX,56793,US
+184,184,shipping,Austin,TX,60296,US
+185,185,shipping,Denver,CO,84729,US
+186,186,shipping,Denver,CO,42270,US
+187,187,shipping,Boston,MA,70902,US
+188,188,shipping,Austin,TX,63790,US
+189,189,shipping,Seattle,WA,44409,US
+190,190,shipping,Atlanta,GA,90952,US
+191,191,shipping,Phoenix,AZ,21627,US
+192,192,shipping,Denver,CO,58590,US
+193,193,shipping,Austin,TX,27146,US
+194,194,shipping,Chicago,IL,17328,US
+195,195,shipping,Phoenix,AZ,64781,US
+196,196,shipping,Phoenix,AZ,29861,US
+197,197,shipping,Atlanta,GA,56645,US
+198,198,shipping,Phoenix,AZ,68136,US
+199,199,shipping,Denver,CO,30928,US
+200,200,shipping,Phoenix,AZ,95255,US
+201,201,shipping,Boston,MA,70795,US
+202,202,shipping,Seattle,WA,17227,US
+203,203,shipping,Austin,TX,32834,US
+204,204,shipping,Phoenix,AZ,29864,US
+205,205,shipping,Denver,CO,64687,US
+206,206,shipping,Phoenix,AZ,54106,US
+207,207,shipping,Denver,CO,60155,US
+208,208,shipping,Austin,TX,57843,US
+209,209,shipping,New York,NY,27183,US
+210,210,shipping,Boston,MA,15943,US
+211,211,shipping,Atlanta,GA,33772,US
+212,212,shipping,Denver,CO,56119,US
+213,213,shipping,Atlanta,GA,68229,US
+214,214,shipping,Phoenix,AZ,96688,US
+215,215,shipping,Atlanta,GA,59991,US
+216,216,shipping,Denver,CO,17063,US
+217,217,shipping,Denver,CO,85200,US
+218,218,shipping,Seattle,WA,25972,US
+219,219,shipping,Denver,CO,96317,US
+220,220,shipping,Boston,MA,56326,US
+221,221,shipping,Atlanta,GA,28387,US
+222,222,shipping,Boston,MA,64174,US
+223,223,shipping,New York,NY,41163,US
+224,224,shipping,Austin,TX,47610,US
+225,225,shipping,Seattle,WA,72332,US
+226,226,shipping,Denver,CO,76131,US
+227,227,shipping,Denver,CO,45974,US
+228,228,shipping,Austin,TX,23829,US
+229,229,shipping,Atlanta,GA,83384,US
+230,230,shipping,New York,NY,68855,US
+231,231,shipping,Boston,MA,58119,US
+232,232,shipping,Atlanta,GA,27533,US
+233,233,shipping,Denver,CO,71132,US
+234,234,shipping,New York,NY,67905,US
+235,235,shipping,Atlanta,GA,97795,US
+236,236,shipping,Seattle,WA,67520,US
+237,237,shipping,Atlanta,GA,65336,US
+238,238,shipping,Austin,TX,25890,US
+239,239,shipping,Chicago,IL,91042,US
+240,240,shipping,Atlanta,GA,89733,US
+241,241,shipping,Austin,TX,38120,US
+242,242,shipping,Austin,TX,40154,US
+243,243,shipping,Chicago,IL,79229,US
+244,244,shipping,Denver,CO,52967,US
+245,245,shipping,Seattle,WA,48449,US
+246,246,shipping,New York,NY,30198,US
+247,247,shipping,Austin,TX,73142,US
+248,248,shipping,Atlanta,GA,32265,US
+249,249,shipping,Boston,MA,29376,US
+250,250,shipping,Denver,CO,79711,US

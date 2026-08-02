@@ -1,0 +1,3 @@
+contract_tier_id,tier_name,annual_fee,response_hours,reserved_inventory,payment_terms_days
+1,Standard,2400.0,8,False,30
+2,Premier,7200.0,2,True,45
